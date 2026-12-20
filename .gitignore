@@ -1,0 +1,46 @@
+# Credentials and machine-specific configuration
+.env*
+*.key
+*.pem
+*.pfx
+*.p12
+*.crt
+*.secret
+secrets/
+credentials/
+
+# Local Python and editor files
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.idea/
+.vscode/
+.ipynb_checkpoints/
+*.log
+*.tmp
+*.bak
+
+# Private documents, indexes, and reports
+*.pdf
+*.docx
+*.doc
+*.xlsx
+*.pptx
+*.db
+*.db-wal
+*.db-shm
+*.sqlite*
+knowledge_base/
+*_kb/
+memory_data/
+learning_report_*.json
+uploads/
+.gradio/
+gradio_cached_examples/
+flagged/
+.services/
+tmp/
+temp/
